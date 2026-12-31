@@ -449,7 +449,7 @@ html[data-theme="light"] .nav-link.is-active::after {
   border-color: var(--accent-lime);
 }
 
-.btn-nav {
+.btn.btn-nav {
   display: none;
 }
 
@@ -526,7 +526,7 @@ html[data-theme="light"] .menu-toggle {
 
 @media (min-width: 920px) {
   .site-nav { display: block; }
-  .btn-nav { display: inline-flex; }
+  .btn.btn-nav { display: inline-flex; }
   .menu-toggle,
   .mobile-nav { display: none !important; }
 }
@@ -1046,7 +1046,7 @@ html[data-theme="light"] .badge-amber { background: rgba(180, 83, 9, 0.1); color
 
 .pillars-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
   gap: 1.35rem;
 }
 
@@ -1279,7 +1279,7 @@ html[data-theme="light"] .marquee-band {
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
   gap: 1.25rem;
 }
 
@@ -1570,7 +1570,7 @@ html[data-theme="light"] .marquee-band {
 
 .labs-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
   gap: 1.35rem;
 }
 
@@ -1811,7 +1811,7 @@ html[data-theme="light"] .marquee-band {
    ========================================================================== */
 .intent-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
   gap: 1.35rem;
 }
 
@@ -2200,3 +2200,148 @@ dialog.modal-dialog::backdrop {
 }
 
 .error-card p { margin: 0; color: var(--text-secondary); }
+
+/* ==========================================================================
+   Responsive Mobile & Tablet Refinements (320px – 919px)
+   ========================================================================== */
+@media (max-width: 640px) {
+  .container {
+    inline-size: min(100% - 1.75rem, var(--container-max));
+  }
+
+  .scroll-rail {
+    inset-inline-end: 2px;
+    inline-size: 2px;
+  }
+
+  .floating-header {
+    inset-block-start: 0.75rem;
+    padding-inline: 0.75rem;
+  }
+
+  .nav-pill {
+    padding: 0.42rem 0.55rem 0.42rem 0.7rem;
+    gap: 0.5rem;
+    border-radius: 16px;
+  }
+
+  .brand {
+    gap: 0.5rem;
+    min-inline-size: 0;
+  }
+
+  .brand-logo-free {
+    inline-size: 42px;
+    block-size: 42px;
+    margin-block: -4px;
+  }
+
+  .brand-name {
+    font-size: 0.98rem;
+  }
+
+  .brand-sub {
+    font-size: 0.5rem;
+    letter-spacing: 0.1em;
+  }
+
+  .nav-actions {
+    gap: 0.4rem;
+    flex-shrink: 0;
+  }
+
+  .lang-mini-btn {
+    padding: 0.44rem 0.55rem;
+    font-size: 0.7rem;
+  }
+
+  .hero {
+    min-block-size: 100svh;
+  }
+
+  .hero-stage {
+    padding-block: 5.5rem 1.75rem;
+    gap: 1.15rem;
+  }
+
+  .hero-pill {
+    font-size: 0.62rem;
+    letter-spacing: 0.08em;
+    padding: 0.36rem 0.75rem;
+  }
+
+  .hero-display {
+    font-size: clamp(2rem, 8.6vw, 2.75rem);
+    line-height: 1.02;
+  }
+
+  .hero-mascot-speech {
+    font-size: 0.67rem;
+    padding: 0.38rem 0.8rem;
+    line-height: 1.45;
+  }
+
+  .glass-card,
+  .service-card,
+  .intent-card {
+    padding: 1.35rem;
+  }
+
+  .copilot-card {
+    padding: 1.25rem;
+    gap: 1.5rem;
+  }
+
+  .copilot-console {
+    padding: 1rem;
+  }
+
+  .console-header {
+    gap: 0.6rem;
+    flex-wrap: wrap;
+  }
+
+  .console-avatar-wrap {
+    inline-size: 56px;
+    block-size: 56px;
+  }
+
+  .console-avatar-wrap img {
+    inline-size: 54px;
+    block-size: 54px;
+  }
+
+  .console-status {
+    font-size: 0.66rem;
+  }
+
+  .copilot-actions .btn,
+  .labs-cta-bar .btn {
+    inline-size: 100%;
+  }
+
+  .labs-bar-left {
+    align-items: flex-start;
+  }
+
+  .footer-utility {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .modal-shell {
+    padding: 1.15rem;
+  }
+
+  .modal-actions {
+    flex-wrap: wrap;
+  }
+
+  .modal-actions .btn {
+    flex: 1 1 140px;
+  }
+
+  .scroll-buddy {
+    display: none;
+  }
+}
