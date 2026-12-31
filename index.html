@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toppa Labs — Software Engineering &amp; Automation Studio</title>
+  <meta name="description" content="Boutique software engineering studio building custom web apps, operational automations, and ready-to-launch SaaS systems—piercing through operational ceilings.">
+  <meta name="theme-color" content="#0B120E">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/mascot/favicon-32x32.png">
+  <link rel="preload" as="image" href="./assets/hero-dark.jpg" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Skip to main content</a>
+
+  <div class="cosmos-backdrop" aria-hidden="true">
+    <div class="cosmos-stars-near"></div>
+    <div class="cosmos-stars-far"></div>
+    <div class="cosmos-galaxy-a"></div>
+    <div class="cosmos-galaxy-b"></div>
+  </div>
+
+  <!-- RIGHT-EDGE VERTICAL SPIRAL SCROLL PROGRESS BAR -->
+  <div class="scroll-rail" aria-hidden="true">
+    <div class="scroll-rail-fill" id="scroll-progress"></div>
+  </div>
+
+  <!-- FLOATING GLASSMORPHIC PILL NAVBAR (MASCOT = OFFICIAL LOGO) -->
+  <header class="floating-header">
+    <div class="nav-pill">
+      <a class="brand" href="#hero" aria-label="Toppa Labs Home">
+        <img
+          class="pixel-sprite brand-logo-free brand-logo-img"
+          data-hover-sprite="./assets/mascot/toppa-hype.png"
+          data-rest-sprite="./assets/mascot/toppa-smirk.png"
+          src="./assets/mascot/toppa-smirk.png"
+          alt="Toppa Labs pixel-art mecha logo"
+          width="52"
+          height="52"
+        >
+        <span class="brand-wordmark">
+          <span class="brand-name">Toppa Labs</span>
+          <span class="brand-sub">SPIRAL ENGINEERING</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link is-active" href="#hero" data-section="hero" data-i18n="nav.home">Home</a></li>
+          <li><a class="nav-link" href="#services" data-section="services" data-i18n="nav.services">Services</a></li>
+          <li><a class="nav-link" href="#process" data-section="process" data-i18n="nav.process">Spiral Protocol</a></li>
+          <li><a class="nav-link" href="#labs" data-section="labs" data-i18n="nav.labs">Labs</a></li>
+          <li><a class="nav-link" href="#contact" data-section="contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="lang-mini-btn" data-lang-toggle aria-label="Switch language">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M2.5 12H21.5M12 2.5C14.7 5.2 16 8.5 16 12C16 15.5 14.7 18.8 12 21.5C9.3 18.8 8 15.5 8 12C8 8.5 9.3 5.2 12 2.5Z" stroke="currentColor" stroke-width="1.6"/>
+          </svg>
+          <span class="lang-code">EN</span>
+        </button>
+
+        <button type="button" class="btn btn-primary btn-nav" data-open-modal="general" data-i18n="nav.cta">
+          Start a Project
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="menu-bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="#hero" data-i18n="nav.home">Home</a></li>
+        <li><a href="#services" data-i18n="nav.services">Services</a></li>
+        <li><a href="#process" data-i18n="nav.process">Spiral Protocol</a></li>
+        <li><a href="#labs" data-i18n="nav.labs">Labs</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+      <div class="mobile-nav-foot">
+        <button type="button" class="btn btn-secondary btn-sm" data-lang-toggle>
+          <span data-i18n="nav.langSwitch">Cambiar a Español</span>
+        </button>
+        <button type="button" class="btn btn-primary btn-sm" data-open-modal="general" data-i18n="nav.cta">
+          Start a Project
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- 01. SPIRAL BREAKTHROUGH HERO WITH ANIMATED MASCOT GUARDIAN -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          class="hero-art hero-art-dark"
+          src="./assets/hero-dark.jpg"
+          alt=""
+          width="1920"
+          height="1080"
+          fetchpriority="high"
+        >
+        <img
+          class="hero-art hero-art-light"
+          src="./assets/hero-light.jpg"
+          alt=""
+          width="1920"
+          height="1080"
+          loading="lazy"
+        >
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-stage">
+        <div class="hero-headline-wrap">
+          <p class="hero-pill">
+            <span class="pill-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.pill">PIERCE THE CEILING. ENGINEER BEYOND.</span>
+          </p>
+          <h1 id="hero-title" class="hero-display">
+            <span data-i18n="hero.titleLine1">Software engineered to</span>
+            <span class="hero-break" data-i18n="hero.titleLine2">break through every limit.</span>
+          </h1>
+        </div>
+
+        <!-- INTERACTIVE ANIMATED PIXEL-ART MASCOT CENTERPIECE -->
+        <div class="hero-mascot-stage">
+          <button
+            type="button"
+            class="hero-mascot-btn anim-float"
+            id="hero-mascot-btn"
+            aria-label="Interact with Toppa Labs mascot to cycle expressions"
+          >
+            <span class="spiral-orbit" aria-hidden="true"></span>
+            <span class="spiral-glow" aria-hidden="true"></span>
+            <img
+              id="hero-mascot-sprite"
+              class="pixel-sprite hero-mascot-img"
+              src="./assets/mascot/toppa-smirk.png"
+              alt="Toppa Labs animated pixel-art mecha mascot"
+              width="168"
+              height="168"
+              fetchpriority="high"
+            >
+          </button>
+          <p class="hero-mascot-speech" id="hero-mascot-speech" aria-live="polite" data-i18n="hero.speechSmirk">
+            // CLICK MECH · READY TO BREAK LIMITS
+          </p>
+        </div>
+
+        <div class="hero-bottom-controls">
+          <a class="scroll-cue" href="#value-props" aria-label="Scroll to overview">
+            <span class="scroll-mouse" aria-hidden="true">
+              <span class="scroll-wheel"></span>
+            </span>
+          </a>
+
+          <div class="theme-pill" role="group" aria-label="Color theme">
+            <button type="button" class="theme-btn" data-theme-set="light" aria-pressed="false">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="2"/>
+                <path d="M12 2V4.5M12 19.5V22M4.93 4.93L6.7 6.7M17.3 17.3L19.07 19.07M2 12H4.5M19.5 12H22M4.93 19.07L6.7 17.3M17.3 6.7L19.07 4.93" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              <span>LIGHT</span>
+            </button>
+            <button type="button" class="theme-btn is-active" data-theme-set="dark" aria-pressed="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+              <span>DARK</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. EDITORIAL VALUE PROP, 3 PILLARS, SPIRAL TELEMETRY & KPIs -->
+    <section class="section" id="value-props" aria-labelledby="vp-heading">
+      <div class="container">
+        <div class="vp-intro">
+          <h2 id="vp-heading" class="sr-only" data-i18n="vp.srTitle">Boutique Software Engineering Studio</h2>
+          <p class="vp-lead" data-i18n="vp.lead">
+            Toppa Labs is a boutique software engineering &amp; automation studio built to pierce through operational ceilings. We engineer custom platforms, operational automations, and ready-to-launch SaaS systems—combining real engineering discipline with zero agency bureaucracy.
+          </p>
+          <button type="button" class="btn btn-primary btn-glow btn-lg" data-open-modal="general">
+            <span data-i18n="vp.cta">Start a Project</span>
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="glass-card pillar-card">
+            <span class="icon-badge badge-lime" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M13 2L4 14H12L11 22L20 10H12L13 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <h3 data-i18n="vp.p1Title">Drill through ambiguity first</h3>
+            <p data-i18n="vp.p1Body">Before writing code, we map requirements, architecture, and clickable flows—eliminating costly rewrites and scope surprises.</p>
+          </article>
+
+          <article class="glass-card pillar-card">
+            <span class="icon-badge badge-teal" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M12 3L20 7.5V16.5L12 21L4 16.5V7.5L12 3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M12 12L20 7.5M12 12V21M12 12L4 7.5" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <h3 data-i18n="vp.p2Title">Real engineering rigor</h3>
+            <p data-i18n="vp.p2Body">Clean databases, role security, automated staging environments, and honest 40/30/30 milestones built to survive real growth.</p>
+          </article>
+
+          <article class="glass-card pillar-card">
+            <span class="icon-badge badge-amber" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M17 21V19A4 4 0 0 0 13 15H5A4 4 0 0 0 1 19V21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="2"/>
+                <path d="M23 21V19A4 4 0 0 0 20 15.13M16 3.13A4 4 0 0 1 16 10.87" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <h3 data-i18n="vp.p3Title">Direct founder partnership</h3>
+            <p data-i18n="vp.p3Body">No junior handoffs or layers of account managers. You build directly with the lead engineer—in English or Spanish.</p>
+          </article>
+        </div>
+
+        <div class="telemetry-bar" aria-hidden="true">
+          <span class="telemetry-line"></span>
+          <span class="telemetry-code">SPIRAL_CORE.01 &nbsp;—&nbsp; BREAKTHROUGH_INDEX_0.99 &nbsp;—&nbsp; TOPPA_LABS_STUDIO</span>
+          <span class="telemetry-line"></span>
+        </div>
+
+        <dl class="kpi-grid">
+          <div class="kpi-item">
+            <dt class="kpi-value">100%</dt>
+            <dd class="kpi-label" data-i18n="vp.k1">Custom Source Code Ownership</dd>
+          </div>
+          <div class="kpi-item">
+            <dt class="kpi-value">7d</dt>
+            <dd class="kpi-label" data-i18n="vp.k2">Weekly Live Staging Visibility</dd>
+          </div>
+          <div class="kpi-item">
+            <dt class="kpi-value">AI + Dev</dt>
+            <dd class="kpi-label" data-i18n="vp.k3">Spiral-Speed Modern Delivery</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 03. TECH STACK MARQUEE BAND -->
+    <section class="marquee-band" aria-labelledby="stack-heading">
+      <div class="container marquee-head">
+        <h2 id="stack-heading" class="marquee-title" data-i18n="stack.title">Modern engineering stack we scale businesses with</h2>
+        <button type="button" class="marquee-toggle" id="marquee-toggle" data-i18n="stack.pause">Pause motion</button>
+      </div>
+      <div class="marquee-viewport" id="marquee-viewport">
+        <div class="marquee-track">
+          <span class="stack-pill">TypeScript</span>
+          <span class="stack-pill">Next.js</span>
+          <span class="stack-pill">React</span>
+          <span class="stack-pill">PostgreSQL</span>
+          <span class="stack-pill">Node.js</span>
+          <span class="stack-pill">Python · FastAPI</span>
+          <span class="stack-pill">React Native</span>
+          <span class="stack-pill">Docker &amp; Cloud</span>
+          <span class="stack-pill">WhatsApp Business API</span>
+          <span class="stack-pill">Stripe &amp; Billing</span>
+          <span class="stack-pill">n8n Automation</span>
+          <span class="stack-pill">Applied AI &amp; LLMs</span>
+          <span class="stack-pill" aria-hidden="true">TypeScript</span>
+          <span class="stack-pill" aria-hidden="true">Next.js</span>
+          <span class="stack-pill" aria-hidden="true">React</span>
+          <span class="stack-pill" aria-hidden="true">PostgreSQL</span>
+          <span class="stack-pill" aria-hidden="true">Node.js</span>
+          <span class="stack-pill" aria-hidden="true">Python · FastAPI</span>
+          <span class="stack-pill" aria-hidden="true">React Native</span>
+          <span class="stack-pill" aria-hidden="true">Docker &amp; Cloud</span>
+          <span class="stack-pill" aria-hidden="true">WhatsApp Business API</span>
+          <span class="stack-pill" aria-hidden="true">Stripe &amp; Billing</span>
+          <span class="stack-pill" aria-hidden="true">n8n Automation</span>
+          <span class="stack-pill" aria-hidden="true">Applied AI &amp; LLMs</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. OUR SERVICES (2x2 GRID) -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-header centered">
+          <p class="eyebrow" data-i18n="services.eyebrow">OUR CAPABILITIES</p>
+          <h2 id="services-title" class="section-title" data-i18n="services.title">Engineering tailored to your stage of growth.</h2>
+          <p class="section-lead" data-i18n="services.lead">Four focused tracks—from custom full-stack platforms to ready-to-launch systems deployed in days.</p>
+        </div>
+
+        <div class="services-grid-2x2">
+          <article class="glass-card service-card">
+            <div class="service-top">
+              <span class="icon-badge badge-lime" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M16 18L22 12L16 6M8 6L2 12L8 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <span class="mono-meta" data-i18n="services.s1Meta">4–12 WEEKS</span>
+            </div>
+            <h3 data-i18n="services.s1Title">Custom Software Engineering</h3>
+            <p data-i18n="services.s1Body">Full-stack web apps, internal operational systems, SaaS products, and APIs built from scratch with clean databases, role permissions, and full source-code ownership.</p>
+            <button type="button" class="service-link link-lime" data-open-modal="custom" data-i18n="services.more">Explore &amp; scope →</button>
+          </article>
+
+          <article class="glass-card service-card">
+            <div class="service-top">
+              <span class="icon-badge badge-teal" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <circle cx="6" cy="6" r="3" stroke="currentColor" stroke-width="2"/>
+                  <circle cx="18" cy="18" r="3" stroke="currentColor" stroke-width="2"/>
+                  <path d="M8.5 7.5L15.5 16.5M18 6V12M6 18V12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <span class="mono-meta" data-i18n="services.s2Meta">1–4 WEEKS</span>
+            </div>
+            <h3 data-i18n="services.s2Title">Workflow &amp; CRM Automation</h3>
+            <p data-i18n="services.s2Body">We eliminate hours wasted copying data between Excel, email, and WhatsApp—building reliable webhooks, dashboards, and practical AI pipelines that save real payroll.</p>
+            <button type="button" class="service-link link-teal" data-open-modal="automation" data-i18n="services.more">Explore &amp; scope →</button>
+          </article>
+
+          <article class="glass-card service-card">
+            <div class="service-top">
+              <span class="icon-badge badge-violet" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <rect x="3" y="4" width="18" height="14" rx="2" stroke="currentColor" stroke-width="2"/>
+                  <path d="M8 21H16M12 18V21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <span class="mono-meta" data-i18n="services.s3Meta">5–15 DAYS</span>
+            </div>
+            <h3 data-i18n="services.s3Title">Ready-to-Launch Solutions</h3>
+            <p data-i18n="services.s3Body">Proven Toppa Labs blueprints—inventory, QR ordering, client portals, and recurring memberships—branded to your business and deployed fast for SMBs.</p>
+            <button type="button" class="service-link link-violet" data-open-modal="ready" data-i18n="services.more">Explore &amp; scope →</button>
+          </article>
+
+          <article class="glass-card service-card">
+            <div class="service-top">
+              <span class="icon-badge badge-amber" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M2 17L12 22L22 17M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <span class="mono-meta" data-i18n="services.s4Meta">1–2 WEEKS</span>
+            </div>
+            <h3 data-i18n="services.s4Title">Product Discovery &amp; UX/UI</h3>
+            <p data-i18n="services.s4Body">Have an idea without specs yet? We deliver a validated Scope Document (SRS), technical architecture map, interactive UI prototype, and fixed build quote.</p>
+            <button type="button" class="service-link link-amber" data-open-modal="discovery" data-i18n="services.more">Explore &amp; scope →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. SPIRAL PROTOCOL (4-COLUMN PROCESS WITH ANIMATED MASCOT EXPRESSIONS PER PHASE) -->
+    <section class="section section-surface" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-header centered">
+          <p class="eyebrow" data-i18n="process.eyebrow">THE SPIRAL PROTOCOL</p>
+          <h2 id="process-title" class="section-title" data-i18n="process.title">Disciplined evolution from underground to orbit.</h2>
+          <p class="section-lead" data-i18n="process.lead">No black boxes, no disappearing for months. Every phase pairs engineering clarity with a concrete deliverable you approve.</p>
+        </div>
+
+        <ol class="way-grid">
+          <li class="glass-card way-card way-deadpan">
+            <div class="way-head">
+              <span class="way-mascot-badge">
+                <img class="pixel-sprite way-sprite" src="./assets/mascot/toppa-deadpan.png" alt="" width="56" height="56" loading="lazy">
+              </span>
+              <span class="way-num">01</span>
+            </div>
+            <h3 data-i18n="process.p1Title">Surface Scan &amp; Scope</h3>
+            <p data-i18n="process.p1Body">30-minute diagnostic call + written Scope Document defining exact modules, integrations, and exclusions before quoting.</p>
+          </li>
+
+          <li class="glass-card way-card way-smirk">
+            <div class="way-head">
+              <span class="way-mascot-badge">
+                <img class="pixel-sprite way-sprite" src="./assets/mascot/toppa-smirk.png" alt="" width="56" height="56" loading="lazy">
+              </span>
+              <span class="way-num">02</span>
+            </div>
+            <h3 data-i18n="process.p2Title">Core Architecture &amp; UX</h3>
+            <p data-i18n="process.p2Body">Database schema, API blueprint, and clickable UX screens validated by you while adjustments are still fast and inexpensive.</p>
+          </li>
+
+          <li class="glass-card way-card way-hype">
+            <div class="way-head">
+              <span class="way-mascot-badge">
+                <img class="pixel-sprite way-sprite" src="./assets/mascot/toppa-hype.png" alt="" width="56" height="56" loading="lazy">
+              </span>
+              <span class="way-num">03</span>
+            </div>
+            <h3 data-i18n="process.p3Title">Spiral Sprints on Staging</h3>
+            <p data-i18n="process.p3Body">Weekly or biweekly sprints deployed to a live private staging URL so your team clicks, tests, and approves real progress.</p>
+          </li>
+
+          <li class="glass-card way-card way-glitch">
+            <div class="way-head">
+              <span class="way-mascot-badge">
+                <img class="pixel-sprite way-sprite" src="./assets/mascot/toppa-glitch.png" alt="" width="56" height="56" loading="lazy">
+              </span>
+              <span class="way-num">04</span>
+            </div>
+            <h3 data-i18n="process.p4Title">Breakthrough Launch &amp; Care</h3>
+            <p data-i18n="process.p4Body">Aggressive edge-case QA, recorded team training, 30-day bug warranty, and optional monthly Care &amp; Evolution retainers.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 06. INTERACTIVE ANIMATED TOPPA CO-PILOT SHOWCASE -->
+    <section class="section" id="copilot" aria-labelledby="copilot-title">
+      <div class="container">
+        <div class="copilot-card">
+          <div class="copilot-info">
+            <p class="hero-pill pill-subtle">
+              <span class="pill-dot" aria-hidden="true"></span>
+              <span data-i18n="copilot.eyebrow">TOPPA LABS · STUDIO CO-PILOT</span>
+            </p>
+            <h2 id="copilot-title" class="copilot-title" data-i18n="copilot.title">Straight engineering answers, before our first call.</h2>
+            <p class="copilot-desc" data-i18n="copilot.desc">
+              Click any prompt on the right to see our animated mecha mascot respond in real time with how Toppa Labs scopes timelines, pricing, automation, and warranty—sharing the same spiral craft as sister brand <strong>Chowanza</strong>.
+            </p>
+
+            <ul class="copilot-bullets">
+              <li data-i18n="copilot.b1">Clear 40 / 30 / 30 milestone structure—zero hidden fees</li>
+              <li data-i18n="copilot.b2">Bilingual remote collaboration (US, EU &amp; LATAM · UTC-4)</li>
+              <li data-i18n="copilot.b3">100% source code &amp; cloud ownership transferred to you</li>
+            </ul>
+
+            <div class="copilot-actions">
+              <button type="button" class="btn btn-primary btn-glow" data-open-modal="general">
+                <span data-i18n="copilot.ctaPrimary">Book a Discovery Call</span>
+                <span aria-hidden="true">→</span>
+              </button>
+              <a class="btn btn-secondary" href="#labs">
+                <span data-i18n="copilot.ctaSecondary">Explore Labs &amp; Home OS</span>
+                <span aria-hidden="true">↓</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="copilot-console" aria-live="polite">
+            <div class="console-header">
+              <div class="console-avatar-wrap state-smirk" id="copilot-avatar-wrap">
+                <img
+                  id="copilot-sprite"
+                  class="pixel-sprite"
+                  src="./assets/mascot/toppa-smirk.png"
+                  alt="Toppa Labs animated mecha mascot"
+                  width="74"
+                  height="74"
+                >
+              </div>
+              <div>
+                <p class="console-name">Toppa Co-Pilot</p>
+                <p class="console-status">
+                  <span class="pill-dot" aria-hidden="true"></span>
+                  <span data-i18n="copilot.online">Online now · Engineering Desk</span>
+                </p>
+              </div>
+              <span class="console-badge" id="copilot-state-tag">SMIRK</span>
+            </div>
+
+            <div class="console-messages">
+              <div class="msg-bubble msg-user" id="copilot-q">
+                How do pricing and source code ownership work?
+              </div>
+              <div class="msg-bubble msg-bot" id="copilot-a">
+                After a free 30-min Discovery Call, we send a fixed phase proposal (40% start, 30% staging beta, 30% launch). Once completed, 100% of custom code and cloud infrastructure belongs to you—zero lock-in.
+              </div>
+            </div>
+
+            <div class="console-prompts">
+              <p class="prompts-label" data-i18n="copilot.tryAsking">TRY ASKING</p>
+              <div class="prompt-chips" role="group" aria-label="Preset questions">
+                <button type="button" class="prompt-chip is-active" data-prompt="pricing" aria-pressed="true" data-i18n="copilot.qPricing">Pricing &amp; code ownership?</button>
+                <button type="button" class="prompt-chip" data-prompt="speed" aria-pressed="false" data-i18n="copilot.qSpeed">How fast can an MVP launch?</button>
+                <button type="button" class="prompt-chip" data-prompt="excel" aria-pressed="false" data-i18n="copilot.qExcel">Replace Excel &amp; WhatsApp chaos?</button>
+                <button type="button" class="prompt-chip" data-prompt="warranty" aria-pressed="false" data-i18n="copilot.qWarranty">What if a bug hits after launch?</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07. INSIDE TOPPA LABS (PRODUCTS & BLUEPRINTS) -->
+    <section class="section section-surface" id="labs" aria-labelledby="labs-title">
+      <div class="container">
+        <div class="section-header centered">
+          <p class="outline-pill" data-i18n="labs.pill">Products &amp; Blueprints</p>
+          <h2 id="labs-title" class="section-title">
+            <span data-i18n="labs.titleStart">Inside</span>
+            <span class="accent-text" data-i18n="labs.titleAccent">Toppa Labs</span>
+          </h2>
+          <p class="section-lead" data-i18n="labs.lead">Our flagship in-house SaaS built in public alongside battle-tested business blueprints ready to adapt for your company.</p>
+        </div>
+
+        <div class="labs-grid">
+          <article class="glass-card lab-card">
+            <div class="lab-visual visual-lime">
+              <span class="cat-pill cat-lime" data-i18n="labs.c1Cat">SaaS · Build in Public</span>
+              <div class="ui-wireframe" aria-hidden="true">
+                <div class="wf-bar"><span>HOME_OS // MODULAR</span><span>v0.1</span></div>
+                <div class="wf-rows">
+                  <div class="wf-row"><span class="wf-dot"></span>Groceries &amp; Auto-Restock</div>
+                  <div class="wf-row"><span class="wf-dot"></span>Recurring Home Maintenance</div>
+                  <div class="wf-row"><span class="wf-dot"></span>Fixed Bills + Receipt AI</div>
+                </div>
+              </div>
+            </div>
+            <div class="lab-body">
+              <h3>Home OS</h3>
+              <p data-i18n="labs.c1Desc">Modular household management app for families &amp; solo living—unifying groceries, maintenance, and fixed expenses with low-friction receipt/voice AI capture.</p>
+              <div class="lab-meta">
+                <img class="pixel-sprite meta-mascot" src="./assets/mascot/toppa-smirk.png" alt="" width="24" height="24" loading="lazy">
+                <span>Toppa Labs</span>
+                <span class="meta-sep">·</span>
+                <span data-i18n="labs.c1Time">Flagship Product</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card lab-card">
+            <div class="lab-visual visual-amber">
+              <span class="cat-pill cat-amber" data-i18n="labs.c2Cat">Retail &amp; QR</span>
+              <div class="ui-wireframe" aria-hidden="true">
+                <div class="wf-bar"><span>STOCK_ORDER // BLUEPRINT</span><span>READY</span></div>
+                <div class="wf-rows">
+                  <div class="wf-row"><span class="wf-dot dot-amber"></span>Live Stock Alerts &amp; SKUs</div>
+                  <div class="wf-row"><span class="wf-dot dot-amber"></span>QR Digital Menu &amp; Orders</div>
+                  <div class="wf-row"><span class="wf-dot dot-amber"></span>Daily Cashflow Analytics</div>
+                </div>
+              </div>
+            </div>
+            <div class="lab-body">
+              <h3>Toppa Stock &amp; Order</h3>
+              <p data-i18n="labs.c2Desc">Ready-to-adapt inventory, QR ordering, and sales dashboard replacing chaotic spreadsheets and manual WhatsApp orders in days.</p>
+              <div class="lab-meta">
+                <img class="pixel-sprite meta-mascot" src="./assets/mascot/toppa-smirk.png" alt="" width="24" height="24" loading="lazy">
+                <span>Toppa Labs</span>
+                <span class="meta-sep">·</span>
+                <span data-i18n="labs.c2Time">5–15d Deploy</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card lab-card">
+            <div class="lab-visual visual-teal">
+              <span class="cat-pill cat-teal" data-i18n="labs.c3Cat">Services &amp; CRM</span>
+              <div class="ui-wireframe" aria-hidden="true">
+                <div class="wf-bar"><span>PULSE_CRM // BLUEPRINT</span><span>READY</span></div>
+                <div class="wf-rows">
+                  <div class="wf-row"><span class="wf-dot dot-teal"></span>Bookings &amp; Attendance</div>
+                  <div class="wf-row"><span class="wf-dot dot-teal"></span>Recurring Memberships</div>
+                  <div class="wf-row"><span class="wf-dot dot-teal"></span>WhatsApp Payment Alerts</div>
+                </div>
+              </div>
+            </div>
+            <div class="lab-body">
+              <h3>Toppa Pulse</h3>
+              <p data-i18n="labs.c3Desc">Adaptable portal for gyms, clinics, and studios: membership tracking, bookings, and automated renewal reminders with zero manual chasing.</p>
+              <div class="lab-meta">
+                <img class="pixel-sprite meta-mascot" src="./assets/mascot/toppa-smirk.png" alt="" width="24" height="24" loading="lazy">
+                <span>Toppa Labs</span>
+                <span class="meta-sep">·</span>
+                <span data-i18n="labs.c3Time">5–15d Deploy</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="labs-cta-bar">
+          <div class="labs-bar-left">
+            <img class="pixel-sprite anim-hype-idle" src="./assets/mascot/toppa-hype.png" alt="" width="52" height="52" loading="lazy">
+            <div>
+              <h3 data-i18n="labs.barTitle">Want a live demo or early access to Home OS?</h3>
+              <p data-i18n="labs.barDesc">Request a tailored walkthrough of any blueprint—or join the Home OS early-access list.</p>
+            </div>
+          </div>
+          <button type="button" class="btn btn-primary" data-open-modal="ready">
+            <span data-i18n="labs.barCta">Request Demo / Access</span>
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08. HOW CAN WE HELP? (3 COLOR-CODED INTENT ROUTING CARDS) -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header centered">
+          <p class="eyebrow" data-i18n="contact.eyebrow">GET STARTED</p>
+          <h2 id="contact-title" class="section-title" data-i18n="contact.title">How can we help you today?</h2>
+          <p class="section-lead" data-i18n="contact.lead">Choose the path that fits your project best—every conversation starts directly with engineering.</p>
+        </div>
+
+        <div class="intent-grid">
+          <article class="intent-card intent-lime">
+            <span class="icon-badge badge-lime" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M12 2L19 9L12 22L5 9L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <h3 data-i18n="contact.c1Title">Start a Custom Project</h3>
+            <p data-i18n="contact.c1Body">Need a tailored web app, internal platform, or operational automation? Book a 30-min Discovery Call and get a clear scope &amp; fixed proposal.</p>
+            <button type="button" class="btn intent-btn btn-lime btn-full" data-open-modal="custom">
+              <span data-i18n="contact.c1Btn">Start Project</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="intent-card intent-teal">
+            <span class="icon-badge badge-teal" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M4 14L14 4L20 10L10 20H4V14Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <h3 data-i18n="contact.c2Title">Adapt a Ready System</h3>
+            <p data-i18n="contact.c2Body">Want fast digitization for your shop, clinic, gym, or service business? Launch one of our proven blueprints branded for you in days.</p>
+            <button type="button" class="btn intent-btn btn-teal btn-full" data-open-modal="ready">
+              <span data-i18n="contact.c2Btn">Request Blueprint</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="intent-card intent-violet">
+            <span class="icon-badge badge-violet" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M21 11.5A8.38 8.38 0 0 1 12.5 20a8.5 8.5 0 0 1-3.8-.9L3 21l1.9-5.7a8.5 8.5 0 1 1 16.1-3.8Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <h3 data-i18n="contact.c3Title">Discovery &amp; General Inquiry</h3>
+            <p data-i18n="contact.c3Body">Have an early idea, want a technical audit, or interested in retainers and partnerships? Send us a brief—we reply within 24 business hours.</p>
+            <button type="button" class="btn intent-btn btn-violet btn-full" data-open-modal="discovery">
+              <span data-i18n="contact.c3Btn">Talk to Engineering</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FLOATING SCROLL-REACTIVE MASCOT COMPANION -->
+  <button
+    type="button"
+    class="scroll-buddy"
+    id="scroll-buddy"
+    data-open-modal="general"
+    aria-label="Open Discovery Call modal with Toppa Labs mascot"
+    hidden
+  >
+    <span class="buddy-tip" id="buddy-tip" data-i18n="buddy.tip">Ready to build?</span>
+    <span class="buddy-frame">
+      <img
+        id="buddy-sprite"
+        class="pixel-sprite"
+        src="./assets/mascot/toppa-smirk.png"
+        alt=""
+        width="62"
+        height="62"
+      >
+      <span class="buddy-dot" aria-hidden="true"></span>
+    </span>
+  </button>
+
+  <!-- 09. ENTERPRISE 4-COLUMN FOOTER (MASCOT = OFFICIAL LOGO) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col-brand">
+          <div class="footer-brand-row">
+            <img
+              class="pixel-sprite footer-logo-free brand-logo-img"
+              data-hover-sprite="./assets/mascot/toppa-hype.png"
+              data-rest-sprite="./assets/mascot/toppa-smirk.png"
+              src="./assets/mascot/toppa-smirk.png"
+              alt="Toppa Labs mascot logo"
+              width="58"
+              height="58"
+              loading="lazy"
+            >
+            <div class="brand-wordmark">
+              <span class="brand-name">Toppa Labs</span>
+              <span class="brand-sub">SPIRAL ENGINEERING</span>
+            </div>
+          </div>
+          <p class="footer-desc" data-i18n="footer.desc">Boutique software engineering, operational automation, and SaaS studio. Sister brand to <strong>Chowanza</strong>.</p>
+          <p class="footer-contact-meta">
+            <a href="mailto:contact@toppalabs.com">contact@toppalabs.com</a><br>
+            <span data-i18n="footer.regions">Global · LATAM, US &amp; Europe (UTC-4)</span>
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h2 class="footer-heading" data-i18n="footer.servicesHead">SERVICES</h2>
+          <ul>
+            <li><a href="#services" data-i18n="services.s1Title">Custom Software Engineering</a></li>
+            <li><a href="#services" data-i18n="services.s2Title">Workflow &amp; CRM Automation</a></li>
+            <li><a href="#services" data-i18n="services.s3Title">Ready-to-Launch Solutions</a></li>
+            <li><a href="#services" data-i18n="services.s4Title">Product Discovery &amp; UX/UI</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2 class="footer-heading" data-i18n="footer.studioHead">STUDIO</h2>
+          <ul>
+            <li><a href="#process" data-i18n="nav.process">Spiral Protocol</a></li>
+            <li><a href="#labs">Home OS (Build in Public)</a></li>
+            <li><a href="#copilot">Toppa Co-Pilot</a></li>
+            <li><a href="./404.html" data-i18n="footer.glitch">404 Glitch Page</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2 class="footer-heading" data-i18n="footer.contactHead">CONTACT</h2>
+          <button type="button" class="btn btn-primary btn-sm footer-cta" data-open-modal="general">
+            <span data-i18n="footer.schedule">Schedule a Call</span>
+            <span aria-hidden="true">↗</span>
+          </button>
+          <div class="social-row">
+            <a class="social-btn" href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+            <a class="social-btn" href="https://github.com/chowanza" target="_blank" rel="noopener noreferrer" aria-label="GitHub">gh</a>
+            <a class="social-btn" href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="Chowanza YouTube">yt</a>
+            <a class="social-btn" href="mailto:contact@toppalabs.com" aria-label="Email">@</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-utility">
+        <div class="theme-pill theme-pill-sm" role="group" aria-label="Footer color theme">
+          <button type="button" class="theme-btn" data-theme-set="light" aria-pressed="false">Light</button>
+          <button type="button" class="theme-btn is-active" data-theme-set="dark" aria-pressed="true">Dark</button>
+        </div>
+
+        <p class="footer-legal">© <span id="year">2026</span> Toppa Labs · <span data-i18n="footer.rights">Engineering software that breaks through limits.</span></p>
+
+        <button type="button" class="lang-footer-btn" data-lang-toggle aria-label="Change language">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M2.5 12H21.5M12 2.5C14.7 5.2 16 8.5 16 12C16 15.5 14.7 18.8 12 21.5C9.3 18.8 8 15.5 8 12C8 8.5 9.3 5.2 12 2.5Z" stroke="currentColor" stroke-width="1.6"/>
+          </svg>
+          <span class="lang-code">EN</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- NATIVE MODAL DIALOG FOR DISCOVERY CALL (MODERN WEB GUIDANCE) -->
+  <dialog id="discovery-modal" class="modal-dialog" closedby="any" aria-labelledby="modal-title">
+    <div class="modal-shell">
+      <header class="modal-header">
+        <div class="modal-title-row">
+          <img class="pixel-sprite modal-logo-free" src="./assets/mascot/toppa-smirk.png" alt="" width="48" height="48">
+          <div>
+            <p class="eyebrow eyebrow-sm" data-i18n="modal.kicker">// 30-MIN DIAGNOSTIC</p>
+            <h2 id="modal-title" class="modal-title" data-i18n="modal.title">Book a Discovery Call</h2>
+          </div>
+        </div>
+        <button type="button" class="icon-close" id="modal-close-btn" aria-label="Close dialog">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </header>
+
+      <form id="discovery-form" class="modal-form" novalidate>
+        <div class="form-row-2">
+          <div class="field">
+            <label for="lead-name" data-i18n="modal.nameLabel">Your Name *</label>
+            <input id="lead-name" name="name" type="text" autocomplete="name" required autofocus placeholder="Alex Rivera">
+          </div>
+          <div class="field">
+            <label for="lead-email" data-i18n="modal.emailLabel">Work Email *</label>
+            <input id="lead-email" name="email" type="email" inputmode="email" autocomplete="email" required placeholder="alex@company.com">
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="field">
+            <label for="lead-service" data-i18n="modal.serviceLabel">Service Track</label>
+            <select id="lead-service" name="service">
+              <option value="custom" data-i18n="modal.optCustom">Custom Software Engineering</option>
+              <option value="automation" data-i18n="modal.optAuto">Workflow &amp; CRM Automation</option>
+              <option value="ready" data-i18n="modal.optReady">Ready-to-Launch Solution</option>
+              <option value="discovery" data-i18n="modal.optDiscovery">Product Discovery &amp; UX/UI</option>
+              <option value="retainer" data-i18n="modal.optRetainer">Care &amp; Evolution Retainer</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="lead-budget" data-i18n="modal.budgetLabel">Estimated Budget (USD)</label>
+            <select id="lead-budget" name="budget">
+              <option value="under-1k">&lt; $1,000</option>
+              <option value="1k-3k" selected>$1,000 – $3,000</option>
+              <option value="3k-8k">$3,000 – $8,000</option>
+              <option value="8k-plus">$8,000+</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="lead-brief" data-i18n="modal.briefLabel">What problem are we solving? *</label>
+          <textarea id="lead-brief" name="brief" rows="4" required placeholder="Tell us about your current bottleneck, timeline, or idea..."></textarea>
+        </div>
+
+        <p id="form-error" class="form-error" role="alert" hidden></p>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-secondary" id="modal-cancel-btn" data-i18n="modal.cancel">Cancel</button>
+          <button type="submit" class="btn btn-primary" data-i18n="modal.submit">Prepare Discovery Brief</button>
+        </div>
+      </form>
+
+      <div id="modal-success" class="modal-success" hidden>
+        <img
+          class="pixel-sprite anim-hype-idle"
+          src="./assets/mascot/toppa-hype.png"
+          alt="Toppa Labs mascot celebrating your discovery brief"
+          width="96"
+          height="96"
+        >
+        <h3 data-i18n="modal.successTitle">Discovery Brief Ready!</h3>
+        <p data-i18n="modal.successBody">Your project brief is formatted and ready. Send it directly via email or copy it to share on WhatsApp / LinkedIn—we respond within 24 business hours.</p>
+        <div class="success-actions">
+          <a id="mailto-link" class="btn btn-primary" href="mailto:contact@toppalabs.com" data-i18n="modal.sendEmail">Open in Email Client</a>
+          <button type="button" class="btn btn-secondary" id="copy-brief-btn" data-i18n="modal.copyBrief">Copy Brief</button>
+        </div>
+        <button type="button" class="btn btn-ghost btn-sm" id="modal-reset-btn" data-i18n="modal.newBrief">Submit another inquiry</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="./i18n.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>
