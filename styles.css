@@ -759,6 +759,7 @@ html[data-theme="light"] .hero-mascot-speech {
   }
 
   .anim-deadpan .hero-mascot-img,
+  .anim-deadpan-solo,
   .state-deadpan img {
     animation: mascot-deadpan 3.6s ease-in-out infinite;
   }
